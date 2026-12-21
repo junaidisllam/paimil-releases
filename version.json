@@ -1,8 +1,8 @@
 {
-  "tagName": "v1.0.5",
-  "versionName": "1.0.5",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/junaidisllam/paimil-releases/releases/download/v1.0.5/Paimil-v1.0.5.apk",
-  "apkSizeBytes": 886445,
-  "changelog": "• সব অ্যান্ড্রয়েড ডিভাইসের জন্য অ্যাডাপ্টিভ মাইক্রোফোন ও অটো-গেইন আপগ্রেড\n• রাতের বেলা নরম বা কম ভলিউমে কথা বললেও স্পষ্টভাবে শোনা ও রেকর্ড করার সুবিধা\n• VOICE_RECOGNITION সোর্স কাজ না করলে অটো MIC ও 44.1kHz ফলব্যাক\n• মাইক্রোফোন পারমিশন অটো-রিকোয়েস্ট ও সঠিক নেটওয়ার্ক/মাইক এরর মেসেজ"
+  "tagName": "v1.0.6",
+  "versionName": "1.0.6",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/junaidisllam/paimil-releases/releases/download/v1.0.6/Paimil-v1.0.6.apk",
+  "apkSizeBytes": 887399,
+  "changelog": "• স্মার্ট মাইক্রোফোন ডায়াগনস্টিকস: ফোন/অ্যাপ কল চলাকালীন বা অন্য অ্যাপ মাইক দখল করলে স্পষ্ট কারণ দেখাবে\n• ব্লুটুথ ইয়ারবাড/হেডসেট থেকে শব্দ না এলে অটো ফোনের বিল্ট-ইন মাইকে সুইচ ও ডিভাইস নামসহ নোটিস\n• রাতের নিরিবিলি পরিবেশে নরম গলার জন্য অ্যাডাপ্টিভ মাইক ও অটো-গেইন আপগ্রেড"
 }
